@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root { --espresso:#493329; --cream:#fff5ea; --pink:#8f3f5f; --pistachio:#a9bd87; --gold:#e9b66b; --lavender:#b9a7d8; --mint:#b8d9c0; --peach:#f7c9b8; --berry:#9d5572; --blueberry:#7086bd; --coconut:#fffdf6; --white:#fff; --surface:#fff; --surface-soft:rgba(255,255,255,.55); --ink-muted:rgba(73,51,41,.68); --ink-soft:rgba(73,51,41,.52); --line:rgba(73,51,41,.14); font-family:'DM Sans',sans-serif; color:var(--espresso); background:var(--cream); font-synthesis:none; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; }
+* { box-sizing:border-box; }
+body { margin:0; min-width:320px; background:linear-gradient(135deg,#fff5ea 0%,#fff9f2 48%,#f9eef0 100%); line-height:1.5; }
+a { color:inherit; text-decoration:none; }
+button { font:inherit; }
+::selection { background:var(--pink); color:var(--espresso); }
+:focus-visible { outline:2px solid var(--pink); outline-offset:3px; }
+:root[data-theme='summer'] { --cream:#fff6e7; --espresso:#593b2c; --pink:#c46f45; --gold:#efb64d; --pistachio:#b6c982; --lavender:#e4c3cb; }
+:root[data-theme='monsoon'] { --cream:#f0f4fb; --espresso:#30405c; --pink:#5f76b4; --gold:#d6a85b; --pistachio:#a7c6bd; --lavender:#c3c5e2; }
+:root[data-theme='winter'] { --cream:#f8f1f3; --espresso:#49333f; --pink:#9b5578; --gold:#dcae76; --pistachio:#b7c49d; --lavender:#c9b9d9; }
+:root[data-theme='festive'] { --cream:#fff4e4; --espresso:#543128; --pink:#a14663; --gold:#e6ac49; --pistachio:#b6c888; --lavender:#d0afd0; }
